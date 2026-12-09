@@ -165,6 +165,12 @@
         "url": "candycrushsaga://"
     },
     {
+        "id": "capcut",
+        "bundleID": "com.lemon.lvoverseas",
+        "name": "CapCut",
+        "url": "https://www.capcut.com/"
+    },
+    {
         "id": "carrefour",
         "bundleID": "com.carrefour.fid-iphone",
         "name": "Carrefour",
@@ -193,6 +199,12 @@
         "bundleID": "azdev.citymapper",
         "name": "Citymapper",
         "url": "https://citymapper.com"
+    },
+    {
+        "id": "claude",
+        "bundleID": "com.anthropic.claude",
+        "name": "Claude",
+        "url": "https://claude.ai/new"
     },
     {
         "id": "apple-clips",
@@ -399,6 +411,12 @@
         "url": "googledrive://"
     },
     {
+        "id": "google-gemini",
+        "bundleID": "com.google.gemini",
+        "name": "Google Gemini",
+        "url": "https://gemini.google.com/app/download/ios"
+    },
+    {
         "id": "google-maps",
         "bundleID": "com.google.Maps",
         "name": "Google Maps",
@@ -409,6 +427,18 @@
         "bundleID": "com.google.photos",
         "name": "Google Photos",
         "url": "googlephotos://"
+    },
+    {
+        "id": "google-search",
+        "bundleID": "com.google.GoogleMobile",
+        "name": "Google Search",
+        "url": "https://www.google.com/"
+    },
+    {
+        "id": "grok",
+        "bundleID": "ai.x.GrokApp",
+        "name": "Grok",
+        "url": "https://grok.com/"
     },
     {
         "id": "ifood",
@@ -637,6 +667,12 @@
         "bundleID": "com.moneyforward.moneyfwd",
         "name": "MoneyForward ME",
         "url": "moneyforward://"
+    },
+    {
+        "id": "muse-from-meta",
+        "bundleID": "com.facebook.hatch",
+        "name": "Muse from Meta",
+        "url": "https://muse.ai/chat"
     },
     {
         "id": "musinsa",
@@ -927,6 +963,12 @@
         "bundleID": "eu.thalia.app",
         "name": "Thalia",
         "url": "https://www.thalia.de/"
+    },
+    {
+        "id": "threads",
+        "bundleID": "com.burbn.barcelona",
+        "name": "Threads",
+        "url": "https://www.threads.com/"
     },
     {
         "id": "tiktok",
