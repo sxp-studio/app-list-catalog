@@ -1,5 +1,11 @@
 [
     {
+        "id": "1password",
+        "bundleID": "com.1password.1password",
+        "name": "1Password",
+        "url": "onepassword://"
+    },
+    {
         "id": "abema",
         "bundleID": "tv.abema.AbemaTV",
         "name": "ABEMA",
@@ -113,10 +119,22 @@
         "url": "bofa://"
     },
     {
+        "id": "barclays-uk",
+        "bundleID": "uk.co.barclays.bmbappstore",
+        "name": "Barclays (UK)",
+        "url": "https://www.barclays.co.uk/mobilebankingapp"
+    },
+    {
         "id": "bilibili",
         "bundleID": "tv.danmaku.bilianime",
         "name": "Bilibili",
         "url": "https://www.bilibili.com/"
+    },
+    {
+        "id": "bitwarden",
+        "bundleID": "com.8bit.bitwarden",
+        "name": "Bitwarden",
+        "url": "bitwarden://"
     },
     {
         "id": "blablacar",
@@ -129,6 +147,12 @@
         "bundleID": "xyz.blueskyweb.app",
         "name": "Bluesky",
         "url": "https://bsky.app/"
+    },
+    {
+        "id": "bolt",
+        "bundleID": "ee.mtakso.client",
+        "name": "Bolt",
+        "url": "https://bolt.eu/"
     },
     {
         "id": "booking-com",
@@ -144,10 +168,22 @@
         "isFirstParty": true
     },
     {
+        "id": "boursobank",
+        "bundleID": "com.boursorama.boursoclient",
+        "name": "BoursoBank",
+        "url": "https://clients.boursobank.com/"
+    },
+    {
         "id": "bradesco",
         "bundleID": "br.com.bradescora.app",
         "name": "Bradesco",
         "url": "https://www.bradesco.com.br/app_redirect/"
+    },
+    {
+        "id": "brimo",
+        "bundleID": "id.co.bri.newbrimobile",
+        "name": "BRImo",
+        "url": "https://bri.co.id/brimo"
     },
     {
         "id": "bvg",
@@ -187,6 +223,12 @@
         "bundleID": "com.midasplayer.apps.candycrushsaga",
         "name": "Candy Crush Saga",
         "url": "candycrushsaga://"
+    },
+    {
+        "id": "canva",
+        "bundleID": "com.canva.canvaeditor",
+        "name": "Canva",
+        "url": "https://www.canva.com/"
     },
     {
         "id": "capcut",
@@ -237,6 +279,18 @@
         "url": "https://www.chess.com/home"
     },
     {
+        "id": "chime",
+        "bundleID": "com.1debit.ChimeProdApp",
+        "name": "Chime",
+        "url": "https://app.chime.com/"
+    },
+    {
+        "id": "citi-mobile-us",
+        "bundleID": "com.citigroup.citimobile",
+        "name": "Citi Mobile (US)",
+        "url": "https://www.citi.com/"
+    },
+    {
         "id": "citymapper",
         "bundleID": "azdev.citymapper",
         "name": "Citymapper",
@@ -280,6 +334,18 @@
         "bundleID": "com.coupang.Coupang",
         "name": "Coupang",
         "url": "https://link.coupang.com/re/"
+    },
+    {
+        "id": "credit-agricole-ma-banque",
+        "bundleID": "fr.creditagricole.monbudget",
+        "name": "Crédit Agricole Ma Banque",
+        "url": "https://www.credit-agricole.fr/"
+    },
+    {
+        "id": "dana",
+        "bundleID": "id.dana.app",
+        "name": "DANA",
+        "url": "https://link.dana.id/"
     },
     {
         "id": "db-navigator",
@@ -435,6 +501,12 @@
         "url": "googlegmail://"
     },
     {
+        "id": "gojek",
+        "bundleID": "com.go-jek.ios",
+        "name": "Gojek",
+        "url": "gojek://"
+    },
+    {
         "id": "google-authenticator",
         "bundleID": "com.google.Authenticator",
         "name": "Google Authenticator",
@@ -483,6 +555,18 @@
         "url": "https://www.google.com/"
     },
     {
+        "id": "gopay",
+        "bundleID": "com.go-jek.gopay",
+        "name": "GoPay",
+        "url": "https://gopay.co.id/app/"
+    },
+    {
+        "id": "grab",
+        "bundleID": "com.grabtaxi.iphone",
+        "name": "Grab",
+        "url": "grab://"
+    },
+    {
         "id": "grok",
         "bundleID": "ai.x.GrokApp",
         "name": "Grok",
@@ -493,6 +577,12 @@
         "bundleID": "net.bnpparibas.hellobankiphone",
         "name": "Hello bank! (France)",
         "url": "https://www.hellobank.fr/fr/client/accueil"
+    },
+    {
+        "id": "hsbc-uk",
+        "bundleID": "uk.co.hsbc.hsbcukmobilebanking",
+        "name": "HSBC UK",
+        "url": "https://www.hsbc.co.uk/mobile-app/"
     },
     {
         "id": "ifood",
@@ -606,6 +696,12 @@
         "url": "https://obank.kbstar.com/kbapplink"
     },
     {
+        "id": "klarna",
+        "bundleID": "com.klarna.app",
+        "name": "Klarna",
+        "url": "https://www.klarna.com/"
+    },
+    {
         "id": "kleinanzeigen",
         "bundleID": "com.ebaykleinanzeigen.ebc",
         "name": "Kleinanzeigen",
@@ -654,6 +750,12 @@
         "url": "https://linkedin.com"
     },
     {
+        "id": "livin-by-mandiri",
+        "bundleID": "id.bmri.livin",
+        "name": "Livin' by Mandiri",
+        "url": "https://bmri.id/livin"
+    },
+    {
         "id": "lloyds",
         "bundleID": "com.lloydstsb.LloydsTSB",
         "name": "Lloyds Mobile Banking",
@@ -664,6 +766,12 @@
         "bundleID": "com.lydia-app-social",
         "name": "Lydia",
         "url": "https://lydia-app.com"
+    },
+    {
+        "id": "lyft",
+        "bundleID": "com.zimride.instant",
+        "name": "Lyft",
+        "url": "https://www.lyft.com/ride"
     },
     {
         "id": "magazine-luiza",
@@ -723,6 +831,18 @@
         "isFirstParty": true
     },
     {
+        "id": "microsoft-authenticator",
+        "bundleID": "com.microsoft.azureauthenticator",
+        "name": "Microsoft Authenticator",
+        "url": "msauth://"
+    },
+    {
+        "id": "microsoft-teams",
+        "bundleID": "com.microsoft.skype.teams",
+        "name": "Microsoft Teams",
+        "url": "msteams://"
+    },
+    {
         "id": "molotov",
         "bundleID": "tv.molotov.MolotovAppProd",
         "name": "Molotov",
@@ -769,6 +889,18 @@
         "bundleID": "de.no26.Number26",
         "name": "N26",
         "url": "https://app.n26.com/wl/"
+    },
+    {
+        "id": "nationwide-uk",
+        "bundleID": "co.uk.Nationwide.MobileBanking",
+        "name": "Nationwide (UK)",
+        "url": "https://www.nationwide.co.uk/"
+    },
+    {
+        "id": "natwest",
+        "bundleID": "com.monitise.matm.Monitise-iPhone-NatWest-EN-GB",
+        "name": "NatWest",
+        "url": "https://www.natwest.com/"
     },
     {
         "id": "naver",
@@ -970,6 +1102,12 @@
         "url": "shazam://"
     },
     {
+        "id": "shop",
+        "bundleID": "com.jadedlabs.arrive",
+        "name": "Shop",
+        "url": "https://shop.app/"
+    },
+    {
         "id": "shopee-brasil",
         "bundleID": "com.beeasy.shopee.br",
         "name": "Shopee",
@@ -981,6 +1119,12 @@
         "name": "Shortcuts",
         "url": "shortcuts://",
         "isFirstParty": true
+    },
+    {
+        "id": "signal",
+        "bundleID": "org.whispersystems.signal",
+        "name": "Signal",
+        "url": "sgnl://"
     },
     {
         "id": "slack",
@@ -1023,6 +1167,12 @@
         "bundleID": "com.spotify.client",
         "name": "Spotify",
         "url": "https://open.spotify.com/home"
+    },
+    {
+        "id": "starling-bank",
+        "bundleID": "uk.co.starlingbank.Starling",
+        "name": "Starling Bank",
+        "url": "https://www.starlingbank.com/app/"
     },
     {
         "id": "strava",
@@ -1089,6 +1239,12 @@
         "bundleID": "com.vivarepublica.cash",
         "name": "Toss",
         "url": "https://toss.im/_ul/"
+    },
+    {
+        "id": "trade-republic",
+        "bundleID": "de.traderepublic.app",
+        "name": "Trade Republic",
+        "url": "https://traderepublic.com/"
     },
     {
         "id": "apple-translate",
@@ -1204,6 +1360,24 @@
         "url": "weixin://"
     },
     {
+        "id": "wells-fargo",
+        "bundleID": "com.wf.mobilebanking",
+        "name": "Wells Fargo",
+        "url": "https://www.wellsfargo.com/mobile/"
+    },
+    {
+        "id": "wero",
+        "bundleID": "eu.epicompany.wero.wallet",
+        "name": "Wero",
+        "url": "https://wero-wallet.eu/"
+    },
+    {
+        "id": "whatnot",
+        "bundleID": "com.whatnot",
+        "name": "Whatnot",
+        "url": "https://www.whatnot.com/"
+    },
+    {
         "id": "whatsapp",
         "bundleID": "net.whatsapp.WhatsApp",
         "name": "WhatsApp",
@@ -1250,6 +1424,12 @@
         "bundleID": "com.google.ios.youtube",
         "name": "YouTube",
         "url": "https://www.youtube.com/"
+    },
+    {
+        "id": "youtube-music",
+        "bundleID": "com.google.ios.youtubemusic",
+        "name": "YouTube Music",
+        "url": "https://music.youtube.com/"
     },
     {
         "id": "yuka",
