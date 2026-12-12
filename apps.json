@@ -30,6 +30,12 @@
         "url": "https://www.amazon.com"
     },
     {
+        "id": "amex-us",
+        "bundleID": "com.americanexpress.amexservice",
+        "name": "Amex (US)",
+        "url": "amexapp://"
+    },
+    {
         "id": "app-store",
         "bundleID": "com.apple.AppStore",
         "name": "App Store",
@@ -101,6 +107,12 @@
         "url": "https://www.bb.com.br/pagaroureceber/"
     },
     {
+        "id": "bank-of-america",
+        "bundleID": "com.bankofamerica.BofA",
+        "name": "Bank of America",
+        "url": "bofa://"
+    },
+    {
         "id": "bilibili",
         "bundleID": "tv.danmaku.bilianime",
         "name": "Bilibili",
@@ -111,6 +123,18 @@
         "bundleID": "com.comuto.comuto",
         "name": "BlaBlaCar",
         "url": "https://www.blablacar.fr"
+    },
+    {
+        "id": "bluesky",
+        "bundleID": "xyz.blueskyweb.app",
+        "name": "Bluesky",
+        "url": "https://bsky.app/"
+    },
+    {
+        "id": "booking-com",
+        "bundleID": "com.booking.BookingApp",
+        "name": "Booking.com",
+        "url": "https://www.booking.com/"
     },
     {
         "id": "apple-books",
@@ -171,6 +195,12 @@
         "url": "https://www.capcut.com/"
     },
     {
+        "id": "capital-one",
+        "bundleID": "com.capitalone.enterprisemobilebanking",
+        "name": "Capital One Mobile",
+        "url": "capitalone://"
+    },
+    {
         "id": "carrefour",
         "bundleID": "com.carrefour.fid-iphone",
         "name": "Carrefour",
@@ -183,6 +213,12 @@
         "url": "https://cash.app/launch/"
     },
     {
+        "id": "chase-us",
+        "bundleID": "com.chase",
+        "name": "Chase Mobile (US)",
+        "url": "https://www.chase.com/digital/mobile-banking"
+    },
+    {
         "id": "chatgpt",
         "bundleID": "com.openai.chat",
         "name": "ChatGPT",
@@ -193,6 +229,12 @@
         "bundleID": "de.check24.check24",
         "name": "Check24",
         "url": "https://www.check24.de/"
+    },
+    {
+        "id": "chess-com",
+        "bundleID": "com.chess.iphone",
+        "name": "Chess.com",
+        "url": "https://www.chess.com/home"
     },
     {
         "id": "citymapper",
@@ -268,6 +310,12 @@
         "bundleID": "com.hammerandchisel.discord",
         "name": "Discord",
         "url": "https://discord.gg/"
+    },
+    {
+        "id": "discover-mobile",
+        "bundleID": "com.discoverfinancial.mobile",
+        "name": "Discover Mobile",
+        "url": "discovermobile://"
     },
     {
         "id": "disney-plus",
@@ -441,6 +489,12 @@
         "url": "https://grok.com/"
     },
     {
+        "id": "hello-bank-fr",
+        "bundleID": "net.bnpparibas.hellobankiphone",
+        "name": "Hello bank! (France)",
+        "url": "https://www.hellobank.fr/fr/client/accueil"
+    },
+    {
         "id": "ifood",
         "bundleID": "br.com.brainweb.ifood",
         "name": "iFood",
@@ -470,6 +524,12 @@
         "name": "iMovie",
         "url": "imovie://",
         "isFirstParty": true
+    },
+    {
+        "id": "ing-deutschland",
+        "bundleID": "de.ingdiba.bankingapp",
+        "name": "ING Deutschland",
+        "url": "https://banking.ing.de/app/da_launch_b2gapp"
     },
     {
         "id": "instagram",
@@ -594,6 +654,12 @@
         "url": "https://linkedin.com"
     },
     {
+        "id": "lloyds",
+        "bundleID": "com.lloydstsb.LloydsTSB",
+        "name": "Lloyds Mobile Banking",
+        "url": "https://www.lloydsbank.com/help-guidance/everyday-banking/mobile-banking-app/app-download.html"
+    },
+    {
         "id": "lydia",
         "bundleID": "com.lydia-app-social",
         "name": "Lydia",
@@ -669,6 +735,12 @@
         "url": "moneyforward://"
     },
     {
+        "id": "monzo",
+        "bundleID": "io.b2a.BankProd",
+        "name": "Monzo",
+        "url": "https://monzo.com/app"
+    },
+    {
         "id": "muse-from-meta",
         "bundleID": "com.facebook.hatch",
         "name": "Muse from Meta",
@@ -730,6 +802,12 @@
         "isFirstParty": true
     },
     {
+        "id": "notion",
+        "bundleID": "notion.id",
+        "name": "Notion",
+        "url": "https://www.notion.so/"
+    },
+    {
         "id": "nubank",
         "bundleID": "com.nu.iphone",
         "name": "Nubank",
@@ -752,6 +830,12 @@
         "bundleID": "com.microsoft.Office.Outlook",
         "name": "Outlook",
         "url": "ms-outlook://"
+    },
+    {
+        "id": "paypal",
+        "bundleID": "com.yourcompany.PPClient",
+        "name": "PayPal",
+        "url": "https://www.paypal.com/myaccount/summary"
     },
     {
         "id": "paypay",
@@ -854,6 +938,12 @@
         "url": "https://retty.me/"
     },
     {
+        "id": "revolut",
+        "bundleID": "com.revolut.revolut",
+        "name": "Revolut",
+        "url": "revolut://"
+    },
+    {
         "id": "apple-safari",
         "bundleID": "com.apple.mobilesafari",
         "name": "Safari",
@@ -917,6 +1007,12 @@
         "url": "https://www.sncf-connect.com"
     },
     {
+        "id": "soundcloud",
+        "bundleID": "com.soundcloud.TouchApp",
+        "name": "SoundCloud",
+        "url": "https://soundcloud.com/"
+    },
+    {
         "id": "sparkasse",
         "bundleID": "de.starfinanz.Finanzstatus",
         "name": "Sparkasse",
@@ -927,6 +1023,12 @@
         "bundleID": "com.spotify.client",
         "name": "Spotify",
         "url": "https://open.spotify.com/home"
+    },
+    {
+        "id": "strava",
+        "bundleID": "com.strava.stravaride",
+        "name": "Strava",
+        "url": "https://www.strava.com/dashboard"
     },
     {
         "id": "subito",
@@ -1020,6 +1122,12 @@
         "url": "authy://"
     },
     {
+        "id": "twitch",
+        "bundleID": "tv.twitch",
+        "name": "Twitch",
+        "url": "https://www.twitch.tv/"
+    },
+    {
         "id": "uber",
         "bundleID": "com.ubercab.UberClient",
         "name": "Uber",
@@ -1100,6 +1208,12 @@
         "bundleID": "net.whatsapp.WhatsApp",
         "name": "WhatsApp",
         "url": "https://www.whatsapp.com/privacy/disclosure"
+    },
+    {
+        "id": "wise",
+        "bundleID": "com.transferwise.Transferwise",
+        "name": "Wise",
+        "url": "https://wise.com/home"
     },
     {
         "id": "x",
